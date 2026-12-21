@@ -1,0 +1,4 @@
+Comandos de Máquinas Virtuais (Atividade 2)
+lsblk -f: Mostra os discos, partições, sistemas de ficheiros e pontos de montagem.
+df -h: Mostra o espaço utilizado e livre em cada sistema de ficheiros.
+hostnamectl: Mostra informações do sistema e o nome do computador.
