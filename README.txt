@@ -1,4 +1,4 @@
-Guia de comandos - Lab_Inf LESI
+Guia de Comandos - LabInf (Ramo Main)
 
 Elementos do grupo:
 - Guilherme da Costa Nogueira (38284)
