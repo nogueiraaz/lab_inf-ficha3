@@ -1,4 +1,4 @@
 Comandos da Linha de Comandos (Atividade 1)
 ls -la: Lista todos os ficheiros e pastas, incluindo ocultos, em formato detalhado.
-cd pasta: Muda o diretório de trabalho atual para a pasta indicada.
+cd pasta: Altera o diretório de trabalho atual para a pasta indicada.
 mkdir nova: Cria uma nova pasta com o nome especificado.
