@@ -1,8 +1,8 @@
-Guia de Comandos - LabInf (Ramo Main)
+Guia de comandos - Lab_Inf LESI
 
 Elementos do grupo:
 - Guilherme da Costa Nogueira (38284)
-- Nome Elemento 2 (Nº)
-- Nome Elemento 3 (Nº)
-- Nome Elemento 4 (Nº)
-- Nome Elemento 5 (Nº)
+- Martim Dinis Ramos de Oliveira Rodrigues (38267)
+- Cristiano da Silva Quinteiro (38268)
+- Tiago Jorge Maia Ferreira (38270)
+- Matheus Fernandes Ribeiro (37635)
