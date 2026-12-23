@@ -1,0 +1,4 @@
+Comandos Git 
+git status : Mostra o estado dos ficheiros na pasta de trabalho e staging area.
+git add . : Adiciona as alterações à área de preparação. 
+git commit -m "msg" : Regista as alterações preparadas no histórico. 
