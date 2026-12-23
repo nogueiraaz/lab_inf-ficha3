@@ -1,0 +1,6 @@
+Git - remoto
+
+git clone - copia um repositorio.
+git push - envia commits.
+git pull - recebe alteracoes.
+git log - mostra o historico.
